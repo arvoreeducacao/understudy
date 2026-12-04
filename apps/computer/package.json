@@ -20,7 +20,7 @@
     "@understudy/protocol": "workspace:*",
     "@understudy/runtime": "workspace:*",
     "playwright-core": "1.63.0",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@types/node": "22.20.5",
