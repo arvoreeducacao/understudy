@@ -175,6 +175,15 @@ export const FEATURED_CONNECTORS: Connector[] = [
     category: "research",
     featured: true,
   },
+  {
+    id: "health-vietnam",
+    icon: "/connectors/health-vietnam.svg",
+    name: "Health Vietnam",
+    url: "https://healthvietnam.com/mcp",
+    publisher: by("healthvietnam.com"),
+    category: "research",
+    featured: true,
+  },
 ];
 
 export const CUSTOM_CONNECTOR = "new";

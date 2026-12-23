@@ -526,6 +526,7 @@ export const ptBR: Messages = {
       slack: "Manda mensagens pelo seu perfil, pedindo aprovação antes de cada uma, a menos que você deixe ele postar sozinho, e lê canais públicos. Não lê suas DMs nem canais privados.",
       mslearn: "Pesquisa na documentação oficial da Microsoft.",
       "cloudflare-docs": "Pesquisa na documentação oficial da Cloudflare.",
+      "health-vietnam": "Pesquisa guias de saúde pública, calculadoras clínicas OMS Ásia-Pacífico e diretório médico (informativo, sem login).",
     } as Record<string, string>,
     connectTitle: (name: string) => `Conectar ${name}`,
     connectKeyLabel: (name: string) => `Cole a sua chave do ${name}`,

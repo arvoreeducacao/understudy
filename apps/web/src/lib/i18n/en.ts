@@ -526,6 +526,7 @@ export const en = {
       slack: "Sends messages as you, asking before each one unless you let it post on its own, and reads public channels. It never reads your DMs or private channels.",
       mslearn: "Searches Microsoft's official documentation.",
       "cloudflare-docs": "Searches Cloudflare's official documentation.",
+      "health-vietnam": "Searches public health guides, WHO Asia-Pacific clinical calculators, and medical directory info (informational, zero sign-in).",
     } as Record<string, string>,
     connectTitle: (name: string) => `Connect ${name}`,
     connectKeyLabel: (name: string) => `Paste your ${name} key`,
